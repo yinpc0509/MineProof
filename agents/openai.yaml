@@ -1,0 +1,7 @@
+interface:
+  display_name: "MineProof"
+  short_description: "Extract and adapt proof modules for theory projects."
+  default_prompt: "Use $mineproof to extract reusable proof modules from these theory papers and plan a paper-level proof for my target theorem."
+
+policy:
+  allow_implicit_invocation: true

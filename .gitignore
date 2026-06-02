@@ -1,0 +1,14 @@
+# Local test artifacts and private research material
+DROBSS/
+DROBSS.zip
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Python/cache noise
+__pycache__/
+*.py[cod]
+
